@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1331-rank-transform-of-an-array](https://github.com/patil-pramod1/LEETCODE/tree/master/1331-rank-transform-of-an-array) |
+| [2262-total-appeal-of-a-string](https://github.com/patil-pramod1/LEETCODE/tree/master/2262-total-appeal-of-a-string) |
 | [2540-minimum-common-value](https://github.com/patil-pramod1/LEETCODE/tree/master/2540-minimum-common-value) |
 | [2784-check-if-array-is-good](https://github.com/patil-pramod1/LEETCODE/tree/master/2784-check-if-array-is-good) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/patil-pramod1/LEETCODE/tree/master/3120-count-the-number-of-special-characters-i) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0940-distinct-subsequences-ii](https://github.com/patil-pramod1/LEETCODE/tree/master/0940-distinct-subsequences-ii) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/patil-pramod1/LEETCODE/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1927-sum-game](https://github.com/patil-pramod1/LEETCODE/tree/master/1927-sum-game) |
+| [2262-total-appeal-of-a-string](https://github.com/patil-pramod1/LEETCODE/tree/master/2262-total-appeal-of-a-string) |
 | [2390-removing-stars-from-a-string](https://github.com/patil-pramod1/LEETCODE/tree/master/2390-removing-stars-from-a-string) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/patil-pramod1/LEETCODE/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/patil-pramod1/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -79,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0940-distinct-subsequences-ii](https://github.com/patil-pramod1/LEETCODE/tree/master/0940-distinct-subsequences-ii) |
+| [2262-total-appeal-of-a-string](https://github.com/patil-pramod1/LEETCODE/tree/master/2262-total-appeal-of-a-string) |
 ## Matrix
 |  |
 | ------- |
